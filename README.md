@@ -9,4 +9,7 @@ Copy and paste the code below and press Enter.
 <li class="">Click the <strong>Start Menu</strong>, type <code>PowerShell</code>, and open it.</li>
 <li class="">Copy and paste the code below and press <strong>Enter.</strong></li>
 
+
+
+
 </ol><div class=launcher-command><div class="language-powershell codeBlockContainer_Ckt0 theme-code-block" style=--prism-color:#393A34;--prism-background-color:#f6f8fa><div class=codeBlockContent_QJqH><pre tabindex=0 class="prism-code language-powershell codeBlock_bY9V thin-scrollbar" style=color:#393A34;background-color:#f6f8fa><code class=codeBlockLines_e6Vv><div class=token-line style=color:#393A34><span class="token plain">irm https://get.activated.win | iex</span><br/></div></code></pre></div></div></div><ol start=3>
